@@ -30,8 +30,13 @@
   "jest": {
     "preset": "ts-jest",
     "testEnvironment": "node",
-    "roots": ["<rootDir>/test"],
-    "moduleFileExtensions": ["ts", "js"]
+    "roots": [
+      "<rootDir>/test"
+    ],
+    "moduleFileExtensions": [
+      "ts",
+      "js"
+    ]
   },
   "dependencies": {
     "core-js": "^3.36.0",
@@ -70,5 +75,10 @@
   "browserslist": [
     "last 2 versions",
     "ie 11"
-  ]
+  ],
+  "//overrides": "2026-12-02 12:07 +03: dev-only tools (jest, Microsoft 365 Agents Toolkit) pulled glob 13 and tar 7 with Dependabot alerts 168, 169; forced to the fixed majors. Repo sweep.",
+  "overrides": {
+    "glob": "^14.0.6",
+    "tar": "^8.0.0"
+  }
 }
