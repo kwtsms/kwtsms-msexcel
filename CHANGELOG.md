@@ -10,6 +10,12 @@ DEPENDS:   Nothing.
 -->
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- The task pane follows the Office theme: it turns dark when Excel is set to Black or Dark Gray. The light look is unchanged.
+- The privacy and support pages follow the device light or dark setting.
+
 ## [1.0.21] - 2026-11-26
 
 ### Added

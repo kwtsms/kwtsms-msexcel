@@ -12,6 +12,8 @@ import { cleanMessage } from "../services/message-utils";
 import { ensureLogSheet, logBatch } from "../services/logger";
 import { getString, formatString } from "../localization/strings";
 import { LogEntry, SendStatus, SendResponse } from "../models/types";
+// 2026-12-06 08:37 +03: follow the Office theme (light or dark), #2225
+import { applyOfficeTheme } from "../services/theme";
 
 // 2026-11-05 14:55 +03: single version constant now lives in the API client, #939.
 const APP_VERSION = api.APP_VERSION;
@@ -63,6 +65,9 @@ let versionDisplay: HTMLElement;
 // ---------------------------------------------------------------------------
 
 Office.onReady((info) => {
+  // 2026-12-06 08:37 +03: set the light or dark look from Office.context.officeTheme at load and when the pane regains focus (Excel has no theme event), #2225
+  applyOfficeTheme();
+  window.addEventListener("focus", applyOfficeTheme);
   if (info.host !== Office.HostType.Excel) return;
 
   // Bind DOM references
