@@ -73,13 +73,13 @@ const en: LocaleStrings = {
   resultSent: "Sent: {count}",
   resultFailed: "Failed: {count}",
   resultSkipped: "Skipped: {count}",
-  resultPointsUsed: "Points used: {count}",
+  resultPointsUsed: "Credits used: {count}",
   // 2026-11-26 12:53 +03: shown when the send answer has "test": true but the add-in sent test=0, #968
   accountTestMode:
     "Your kwtSMS account is in Test mode: the SMS was queued as a test and not delivered. Turn Test mode off in your kwtSMS account to deliver.",
   noPhoneColumn: "Select a phone column",
   noValidNumbers: "No valid phone numbers found",
-  insufficientBalance: "Insufficient balance: {needed} messages to send, {available} points available",
+  insufficientBalance: "Insufficient balance: {needed} messages to send, {available} credits available",
   emptyMessage: "Message is empty after cleaning",
   supportLink: "Support",
   version: "v{version}",
