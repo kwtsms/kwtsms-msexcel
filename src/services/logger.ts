@@ -14,7 +14,7 @@ const HEADERS = [
   "Status",
   "Error Description",
   "Msg ID",
-  "Points Charged",
+  "Credits charged",
 ];
 
 export async function ensureLogSheet(): Promise<void> {

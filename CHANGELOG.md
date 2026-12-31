@@ -13,6 +13,7 @@ DEPENDS:   Nothing.
 ## [Unreleased]
 
 ### Changed
+- The add-in and its log sheet now say "credits", as in your kwtSMS account.
 - The task pane follows the Office theme: it turns dark when Excel is set to Black or Dark Gray. The light look is unchanged.
 - The privacy and support pages follow the device light or dark setting.
 
